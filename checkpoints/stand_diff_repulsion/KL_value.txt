@@ -1,0 +1,39 @@
+0_300
+KL divergence [-1, 1] (P || Q) = 0.219443
+KL divergence [-0.4, 0.4] (P || Q) = 0.123233
+
+0_400
+KL divergence [-1, 1] (P || Q) = 0.457907
+KL divergence [-0.4, 0.4] (P || Q) = 0.219242
+
+0_500
+KL divergence [-1, 1] (P || Q) = 0.293313
+KL divergence [-0.4, 0.4] (P || Q) = 0.249778
+
+0_700
+KL divergence [-1, 1] (P || Q) = 0.412856
+KL divergence [-0.4, 0.4] (P || Q) = 0.386358
+
+1_300
+KL divergence [-1, 1] (P || Q) = 0.248078
+KL divergence [-0.4, 0.4] (P || Q) = 0.148327
+
+1_400
+KL divergence [-1, 1] (P || Q) = 0.312936
+KL divergence [-0.4, 0.4] (P || Q) = 0.105184
+
+1_500
+KL divergence [-1, 1] (P || Q) = 0.217824
+KL divergence [-0.4, 0.4] (P || Q) = 0.107799
+
+1_700
+KL divergence [-1, 1] (P || Q) = 0.282804
+KL divergence [-0.4, 0.4] (P || Q) = 0.187207
+
+2_400
+KL divergence [-1, 1] (P || Q) = 0.307970
+KL divergence [-0.4, 0.4] (P || Q) = 0.120988
+
+3_400
+KL divergence [-1, 1] (P || Q) = 0.308210
+KL divergence [-0.4, 0.4] (P || Q) = 0.134619

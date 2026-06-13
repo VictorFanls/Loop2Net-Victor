@@ -1,0 +1,7 @@
+2_400
+KL divergence [-1, 1] (P || Q) = 0.353776
+KL divergence [-0.4, 0.4] (P || Q) = 0.146401
+
+3_400
+KL divergence [-1, 1] (P || Q) = 0.338076
+KL divergence [-0.4, 0.4] (P || Q) = 0.139167
